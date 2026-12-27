@@ -1,0 +1,78 @@
+site_name: Metaprogramming | Course Wiki
+site_url: https://damarobe.github.io/metaprogramming-wiki/
+repo_url: https://github.com/damarobe/metaprogramming-wiki
+theme:
+  name: material
+  palette:
+  - scheme: default
+    primary: indigo
+    accent: teal
+    toggle:
+      icon: material/weather-night
+      name: Dark theme
+  - scheme: slate
+    primary: indigo
+    accent: teal
+    toggle:
+      icon: material/weather-sunny
+      name: Light theme
+  features:
+  - navigation.sections
+  - navigation.indexes
+  - navigation.top
+  - navigation.footer
+  - search.highlight
+  - content.code.copy
+plugins:
+- search
+- autorefs
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.highlight
+- pymdownx.inlinehilite
+- pymdownx.arithmatex
+extra_css:
+- assets/css/course.css
+extra_javascript:
+- assets/js/questions.js
+- assets/js/graph-data.js
+- assets/js/course.js
+nav:
+- Home: index.md
+- Syllabus: syllabus.md
+- Lectures:
+  - 1. Introduction to metaprogramming: lectures/01.md
+  - 2. C++ template metaprogramming I: lectures/02.md
+  - 3. C++ template metaprogramming II: lectures/03.md
+  - 4. Advanced C++ template metaprogramming: lectures/04.md
+  - 5. Program and data specialization: lectures/05.md
+  - 6. Generic programming in Java I: lectures/06.md
+  - 7. Generic programming in Java II: lectures/07.md
+  - 8. Aspect-oriented programming: lectures/08.md
+  - 9. AspectJ language I: lectures/09.md
+  - 10. AspectJ language II: lectures/10.md
+  - 11. Feature modeling and software product lines: lectures/11.md
+- Concepts:
+  - Encyclopedia: concepts/index.md
+  - Knowledge graph: concepts/graph.md
+- Tutorials:
+  - Library: tutorials/index.md
+  - Introduction to metaprogramming: tutorials/01.md
+  - C++ template metaprogramming I: tutorials/02.md
+  - C++ template metaprogramming II: tutorials/03.md
+  - Advanced C++ template metaprogramming: tutorials/04.md
+  - Program and data specialization: tutorials/05.md
+  - Generic programming in Java I: tutorials/06.md
+  - Generic programming in Java II: tutorials/07.md
+  - Aspect-oriented programming: tutorials/08.md
+  - AspectJ language I: tutorials/09.md
+  - AspectJ language II: tutorials/10.md
+  - Feature modeling and software product lines: tutorials/11.md
+- Animations: animations/index.md
+- Exercises: exercises/index.md
+- Quizzes: quizzes/index.md
+- References: references.md

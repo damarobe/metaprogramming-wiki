@@ -1,0 +1,614 @@
+metaprogramming:
+  id: metaprogramming
+  name: Metaprogramming
+  lectures:
+  - 1
+  related:
+  - code-generation
+  - dsl
+  - higher-order-function
+  - reflection
+reflection:
+  id: reflection
+  name: Reflection
+  lectures:
+  - 1
+  related:
+  - code-generation
+  - dsl
+  - higher-order-function
+  - metaprogramming
+code-generation:
+  id: code-generation
+  name: Code Generation
+  lectures:
+  - 1
+  related:
+  - dsl
+  - higher-order-function
+  - metaprogramming
+  - reflection
+dsl:
+  id: dsl
+  name: Dsl
+  lectures:
+  - 1
+  related:
+  - code-generation
+  - higher-order-function
+  - metaprogramming
+  - reflection
+higher-order-function:
+  id: higher-order-function
+  name: Higher Order Function
+  lectures:
+  - 1
+  related:
+  - code-generation
+  - dsl
+  - metaprogramming
+  - reflection
+function-template:
+  id: function-template
+  name: Function Template
+  lectures:
+  - 2
+  related:
+  - instantiation
+  - macro
+  - specialization
+  - type-deduction
+type-deduction:
+  id: type-deduction
+  name: Type Deduction
+  lectures:
+  - 2
+  related:
+  - function-template
+  - instantiation
+  - macro
+  - specialization
+instantiation:
+  id: instantiation
+  name: Instantiation
+  lectures:
+  - 2
+  related:
+  - function-template
+  - macro
+  - specialization
+  - type-deduction
+specialization:
+  id: specialization
+  name: Specialization
+  lectures:
+  - 2
+  related:
+  - function-template
+  - instantiation
+  - macro
+  - type-deduction
+macro:
+  id: macro
+  name: Macro
+  lectures:
+  - 2
+  related:
+  - function-template
+  - instantiation
+  - specialization
+  - type-deduction
+class-template:
+  id: class-template
+  name: Class Template
+  lectures:
+  - 3
+  related:
+  - constant-parameter
+  - dependent-name
+  - mixin
+  - static-member
+constant-parameter:
+  id: constant-parameter
+  name: Constant Parameter
+  lectures:
+  - 3
+  related:
+  - class-template
+  - dependent-name
+  - mixin
+  - static-member
+dependent-name:
+  id: dependent-name
+  name: Dependent Name
+  lectures:
+  - 3
+  related:
+  - class-template
+  - constant-parameter
+  - mixin
+  - static-member
+mixin:
+  id: mixin
+  name: Mixin
+  lectures:
+  - 3
+  related:
+  - class-template
+  - constant-parameter
+  - dependent-name
+  - static-member
+static-member:
+  id: static-member
+  name: Static Member
+  lectures:
+  - 3
+  related:
+  - class-template
+  - constant-parameter
+  - dependent-name
+  - mixin
+partial-specialization:
+  id: partial-specialization
+  name: Partial Specialization
+  lectures:
+  - 4
+  related:
+  - concept
+  - fold-expression
+  - parameter-pack
+  - sfinae
+  - type-trait
+type-trait:
+  id: type-trait
+  name: Type Trait
+  lectures:
+  - 4
+  related:
+  - concept
+  - fold-expression
+  - parameter-pack
+  - partial-specialization
+  - sfinae
+parameter-pack:
+  id: parameter-pack
+  name: Parameter Pack
+  lectures:
+  - 4
+  related:
+  - concept
+  - fold-expression
+  - partial-specialization
+  - sfinae
+  - type-trait
+fold-expression:
+  id: fold-expression
+  name: Fold Expression
+  lectures:
+  - 4
+  related:
+  - concept
+  - parameter-pack
+  - partial-specialization
+  - sfinae
+  - type-trait
+sfinae:
+  id: sfinae
+  name: Sfinae
+  lectures:
+  - 4
+  related:
+  - concept
+  - fold-expression
+  - parameter-pack
+  - partial-specialization
+  - type-trait
+concept:
+  id: concept
+  name: Concept
+  lectures:
+  - 4
+  related:
+  - fold-expression
+  - parameter-pack
+  - partial-specialization
+  - sfinae
+  - type-trait
+partial-evaluation:
+  id: partial-evaluation
+  name: Partial Evaluation
+  lectures:
+  - 5
+  related:
+  - binding-time
+  - horner-rule
+  - lookup-table
+  - loop-unrolling
+  - program-slicing
+binding-time:
+  id: binding-time
+  name: Binding Time
+  lectures:
+  - 5
+  related:
+  - horner-rule
+  - lookup-table
+  - loop-unrolling
+  - partial-evaluation
+  - program-slicing
+loop-unrolling:
+  id: loop-unrolling
+  name: Loop Unrolling
+  lectures:
+  - 5
+  related:
+  - binding-time
+  - horner-rule
+  - lookup-table
+  - partial-evaluation
+  - program-slicing
+program-slicing:
+  id: program-slicing
+  name: Program Slicing
+  lectures:
+  - 5
+  related:
+  - binding-time
+  - horner-rule
+  - lookup-table
+  - loop-unrolling
+  - partial-evaluation
+lookup-table:
+  id: lookup-table
+  name: Lookup Table
+  lectures:
+  - 5
+  related:
+  - binding-time
+  - horner-rule
+  - loop-unrolling
+  - partial-evaluation
+  - program-slicing
+horner-rule:
+  id: horner-rule
+  name: Horner Rule
+  lectures:
+  - 5
+  related:
+  - binding-time
+  - lookup-table
+  - loop-unrolling
+  - partial-evaluation
+  - program-slicing
+java-generics:
+  id: java-generics
+  name: Java Generics
+  lectures:
+  - 6
+  related:
+  - bounded-type
+  - comparable
+  - generic-method
+  - raw-type
+bounded-type:
+  id: bounded-type
+  name: Bounded Type
+  lectures:
+  - 6
+  related:
+  - comparable
+  - generic-method
+  - java-generics
+  - raw-type
+generic-method:
+  id: generic-method
+  name: Generic Method
+  lectures:
+  - 6
+  related:
+  - bounded-type
+  - comparable
+  - java-generics
+  - raw-type
+comparable:
+  id: comparable
+  name: Comparable
+  lectures:
+  - 6
+  related:
+  - bounded-type
+  - generic-method
+  - java-generics
+  - raw-type
+raw-type:
+  id: raw-type
+  name: Raw Type
+  lectures:
+  - 6
+  related:
+  - bounded-type
+  - comparable
+  - generic-method
+  - java-generics
+type-erasure:
+  id: type-erasure
+  name: Type Erasure
+  lectures:
+  - 7
+  related:
+  - bridge-method
+  - invariance
+  - pecs
+  - wildcard
+invariance:
+  id: invariance
+  name: Invariance
+  lectures:
+  - 7
+  related:
+  - bridge-method
+  - pecs
+  - type-erasure
+  - wildcard
+wildcard:
+  id: wildcard
+  name: Wildcard
+  lectures:
+  - 7
+  related:
+  - bridge-method
+  - invariance
+  - pecs
+  - type-erasure
+pecs:
+  id: pecs
+  name: Pecs
+  lectures:
+  - 7
+  related:
+  - bridge-method
+  - invariance
+  - type-erasure
+  - wildcard
+bridge-method:
+  id: bridge-method
+  name: Bridge Method
+  lectures:
+  - 7
+  related:
+  - invariance
+  - pecs
+  - type-erasure
+  - wildcard
+aspect:
+  id: aspect
+  name: Aspect
+  lectures:
+  - 8
+  related:
+  - advice
+  - crosscutting-concern
+  - join-point
+  - pointcut
+  - weaving
+join-point:
+  id: join-point
+  name: Join Point
+  lectures:
+  - 8
+  related:
+  - advice
+  - aspect
+  - crosscutting-concern
+  - pointcut
+  - weaving
+pointcut:
+  id: pointcut
+  name: Pointcut
+  lectures:
+  - 8
+  related:
+  - advice
+  - aspect
+  - crosscutting-concern
+  - join-point
+  - weaving
+advice:
+  id: advice
+  name: Advice
+  lectures:
+  - 8
+  related:
+  - aspect
+  - crosscutting-concern
+  - join-point
+  - pointcut
+  - weaving
+weaving:
+  id: weaving
+  name: Weaving
+  lectures:
+  - 8
+  related:
+  - advice
+  - aspect
+  - crosscutting-concern
+  - join-point
+  - pointcut
+crosscutting-concern:
+  id: crosscutting-concern
+  name: Crosscutting Concern
+  lectures:
+  - 8
+  related:
+  - advice
+  - aspect
+  - join-point
+  - pointcut
+  - weaving
+call-pointcut:
+  id: call-pointcut
+  name: Call Pointcut
+  lectures:
+  - 9
+  related:
+  - after-advice
+  - context-binding
+  - execution-pointcut
+  - pointcut-pattern
+execution-pointcut:
+  id: execution-pointcut
+  name: Execution Pointcut
+  lectures:
+  - 9
+  related:
+  - after-advice
+  - call-pointcut
+  - context-binding
+  - pointcut-pattern
+context-binding:
+  id: context-binding
+  name: Context Binding
+  lectures:
+  - 9
+  related:
+  - after-advice
+  - call-pointcut
+  - execution-pointcut
+  - pointcut-pattern
+pointcut-pattern:
+  id: pointcut-pattern
+  name: Pointcut Pattern
+  lectures:
+  - 9
+  related:
+  - after-advice
+  - call-pointcut
+  - context-binding
+  - execution-pointcut
+after-advice:
+  id: after-advice
+  name: After Advice
+  lectures:
+  - 9
+  related:
+  - call-pointcut
+  - context-binding
+  - execution-pointcut
+  - pointcut-pattern
+cflow:
+  id: cflow
+  name: Cflow
+  lectures:
+  - 10
+  related:
+  - around-advice
+  - declare-error
+  - inter-type-declaration
+  - memoization
+around-advice:
+  id: around-advice
+  name: Around Advice
+  lectures:
+  - 10
+  related:
+  - cflow
+  - declare-error
+  - inter-type-declaration
+  - memoization
+inter-type-declaration:
+  id: inter-type-declaration
+  name: Inter Type Declaration
+  lectures:
+  - 10
+  related:
+  - around-advice
+  - cflow
+  - declare-error
+  - memoization
+declare-error:
+  id: declare-error
+  name: Declare Error
+  lectures:
+  - 10
+  related:
+  - around-advice
+  - cflow
+  - inter-type-declaration
+  - memoization
+memoization:
+  id: memoization
+  name: Memoization
+  lectures:
+  - 10
+  related:
+  - around-advice
+  - cflow
+  - declare-error
+  - inter-type-declaration
+software-product-line:
+  id: software-product-line
+  name: Software Product Line
+  lectures:
+  - 11
+  related:
+  - configuration
+  - feature-constraint
+  - feature-model
+  - uml-profile
+  - variation-point
+feature-model:
+  id: feature-model
+  name: Feature Model
+  lectures:
+  - 11
+  related:
+  - configuration
+  - feature-constraint
+  - software-product-line
+  - uml-profile
+  - variation-point
+variation-point:
+  id: variation-point
+  name: Variation Point
+  lectures:
+  - 11
+  related:
+  - configuration
+  - feature-constraint
+  - feature-model
+  - software-product-line
+  - uml-profile
+feature-constraint:
+  id: feature-constraint
+  name: Feature Constraint
+  lectures:
+  - 11
+  related:
+  - configuration
+  - feature-model
+  - software-product-line
+  - uml-profile
+  - variation-point
+configuration:
+  id: configuration
+  name: Configuration
+  lectures:
+  - 11
+  related:
+  - feature-constraint
+  - feature-model
+  - software-product-line
+  - uml-profile
+  - variation-point
+uml-profile:
+  id: uml-profile
+  name: Uml Profile
+  lectures:
+  - 11
+  related:
+  - configuration
+  - feature-constraint
+  - feature-model
+  - software-product-line
+  - variation-point
